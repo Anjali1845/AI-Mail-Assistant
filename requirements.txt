@@ -1,0 +1,8 @@
+# Gmail access (same backend as Gmail MCP in Cursor)
+composio>=0.9.0
+
+# Optional: smarter summaries and replies (set OPENAI_API_KEY in .env)
+openai>=1.0.0
+
+# Load settings from a .env file
+python-dotenv>=1.0.0
